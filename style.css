@@ -255,6 +255,8 @@ body.cursor-hover .cursor-orb {
     max-width: 1024px;
     z-index: 50;
     border-radius: 1rem;
+    background: rgba(11, 9, 26, 0.78);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
     transition: all 0.4s ease;
 }
 
@@ -829,6 +831,7 @@ body.cursor-hover .cursor-orb {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 0.5rem;
     margin-bottom: 0.9rem;
 }
 
@@ -1271,6 +1274,19 @@ body.cursor-hover .cursor-orb {
 
     .skills-grid {
         grid-template-columns: repeat(2, 1fr);
+        gap: 0.9rem;
+    }
+
+    .skill-card {
+        padding: 1.1rem;
+    }
+
+    .skill-top h3 {
+        font-size: 0.96rem;
+    }
+
+    .skill-percent {
+        font-size: 0.8rem;
     }
 
     .timeline {
